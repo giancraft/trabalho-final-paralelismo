@@ -1,8 +1,7 @@
 # Paralelização do Fractal de Mandelbrot com OpenMP
 
 Trabalho final de **Programação Concorrente e Paralela**: paralelização do cálculo do Fractal de
-Mandelbrot com OpenMP e análise de balanceamento de carga, sincronização e desempenho (Aulas 02 a 06).
-O tema e a justificativa estão em [TEMA.md](TEMA.md). A apresentação está em
+Mandelbrot com OpenMP e análise de balanceamento de carga, sincronização e desempenho (Aulas 02 a 06). A apresentação está em
 [apresentacao/apresentacao.pptx](apresentacao/apresentacao.pptx).
 
 ![Fractal gerado](imagens/mandelbrot.png)
