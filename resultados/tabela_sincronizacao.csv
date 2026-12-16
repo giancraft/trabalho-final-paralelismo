@@ -1,0 +1,5 @@
+versao,tempo,total_iter,total_min,corretas,execucoes
+omp_sem_protecao,0.2051,626184677.0,624681669,0,5
+omp_critical,0.4396,690812077.0,690812077,5,5
+omp_atomic,0.1909,690812077.0,690812077,5,5
+omp_reduction,0.1941,690812077.0,690812077,5,5

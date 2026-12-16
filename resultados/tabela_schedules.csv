@@ -1,0 +1,7 @@
+schedule,tempo,speedup
+static,0.3748,4.4098
+static_1,0.2051,8.0587
+dynamic_1,0.172,9.6073
+dynamic_16,0.1893,8.7294
+dynamic_64,0.2439,6.7763
+guided_1,0.2568,6.4372
